@@ -1,0 +1,20 @@
+# Ambiente do TCC: Python 3.14
+# Instalação:  python -m pip install -r requirements.txt
+
+# --- Em uso (etapas 1 a 3: frota, IBGE, diagnóstico) ---
+pandas>=3.0.6,<4      # leitura e transformação das bases
+numpy>=2.5            # cálculo numérico (dependência do pandas)
+openpyxl>=3.1.5       # leitura das planilhas .xlsx do Senatran
+xlrd>=2.0.2           # leitura das planilhas .xls antigas do Senatran (2018–2024)
+
+# --- Próximas etapas (descomente ao começar cada uma) ---
+# pyarrow             # Parquet: converter os CSVs do RENAEST (2,7 GB) uma única vez
+# duckdb              # consultas SQL rápidas sobre CSV/Parquet grandes
+# matplotlib          # gráficos
+# seaborn             # gráficos estatísticos
+# scipy               # testes (qui-quadrado, Mann-Kendall via implementação própria)
+# statsmodels         # STL, regressão logística, Poisson/binomial negativa
+# geopandas           # mapas por município (malha do IBGE)
+# libpysal            # matriz de vizinhança espacial
+# esda                # I de Moran e LISA
+# jupyter             # notebooks de análise exploratória

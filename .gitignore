@@ -1,0 +1,47 @@
+# Configurações locais do Claude Code (pessoais, não versionar)
+.claude/settings.local.json
+
+# ------------------------------------------------------------------
+# Dados de origem (grandes e públicos: são baixados de novo pelos scripts)
+# ------------------------------------------------------------------
+# RENAEST (dados abertos do Ministério dos Transportes): até 2,7 GB por arquivo
+docs/renaest_dabertos_*/
+# Planilhas do Senatran baixadas manualmente
+docs/*.xlsx
+docs/*.xls
+# Documento de orientação (uso pessoal). Remova a linha abaixo se quiser versioná-lo.
+docs/orientacoes.pdf
+
+# Downloads brutos (Senatran, SIDRA/IBGE): reproduzíveis por scripts/01_frota e scripts/02_ibge
+dados/brutos/
+# Bases intermediárias (Parquet, recortes temporários)
+dados/intermediarios/
+*.parquet
+
+# ------------------------------------------------------------------
+# Bases finais grandes (reproduzíveis por scripts/01_frota/03_padronizar_frota.py)
+# Ficam no repositório só as bases finais pequenas: recorte BA, UF, IBGE e relatórios.
+# ------------------------------------------------------------------
+dados/finais/frota/frota_municipio_2018_2026_longo.csv
+dados/finais/frota/frota_municipio_2018_2026_largo.csv
+
+# ------------------------------------------------------------------
+# Python
+# ------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+.env
+
+# ------------------------------------------------------------------
+# Sistema operacional e editores
+# ------------------------------------------------------------------
+Thumbs.db
+desktop.ini
+.DS_Store
+~$*
+.vscode/
+.idea/

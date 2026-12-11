@@ -1,0 +1,15 @@
+import sys, pandas as pd
+ba = pd.read_csv(sys.argv[1], sep=';', dtype=str, keep_default_na=False)
+print("lat sample", ba.latitude_acidente.value_counts().head(5).to_dict())
+lat = pd.to_numeric(ba.latitude_acidente.str.replace(',','.'), errors='coerce')
+print("lat valid nonzero", ((lat.notna())&(lat!=0)).mean(), "in BA bbox", lat.between(-18.5,-8.5).mean())
+ni = lambda s: s.isin(['NAO INFORMADO','DESCONHECIDO','DESCONHECIDAS','']) 
+t = pd.DataFrame({c: ba.groupby('ano_acidente')[c].apply(lambda s: round(1-ni(s).mean(),3)) for c in ['fase_dia','tp_acidente','cond_meteorologica','tp_rodovia','cond_pista','tp_pavimento','tp_pista','end_acidente','bairro_acidente']})
+print("preenchimento util por ano (BA)\n", t.to_string())
+ba['fatal']=ba.qtde_acid_com_obitos.astype(int)
+print("fatal rate by year", ba.groupby('ano_acidente').fatal.mean().round(3).to_dict())
+print("obitos by year", ba.groupby('ano_acidente').qtde_obitos.apply(lambda s: s.astype(int).sum()).to_dict())
+print("hora sample", ba.hora_acidente.value_counts().head(5).to_dict())
+m = ba.groupby('mes_ano_acidente').size(); 
+print("monthly 2024-2026", {k:v for k,v in m.items() if k[2:] in ('2024','2025','2026')})
+print("fatal by tp_rodovia", ba.groupby('tp_rodovia').fatal.mean().round(3).to_dict())

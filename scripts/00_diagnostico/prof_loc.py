@@ -1,0 +1,17 @@
+import sys, pandas as pd
+loc = pd.read_csv(sys.argv[1], sep=';', dtype=str, encoding='latin1', keep_default_na=False)
+print("rows", len(loc), "cols", list(loc.columns))
+print("periods", loc.mes_ano_referencia.nunique(), loc.ano_referencia.min(), loc.ano_referencia.max())
+print("per year rows", loc.ano_referencia.value_counts().sort_index().to_dict())
+ba = loc[loc.uf=='BA'].copy()
+for c in ['qtde_habitantes','frota_total','frota_circulante']: ba[c]=pd.to_numeric(ba[c])
+print("BA rows", len(ba), "munic", ba.codigo_ibge.nunique())
+print("BA regiao_metropolitana", ba.drop_duplicates('codigo_ibge').regiao_metropolitana.value_counts().to_dict())
+ssa = ba[ba.codigo_ibge=='2927408'].sort_values(['ano_referencia','mes_referencia'])
+print(ssa[['mes_ano_referencia','qtde_habitantes','frota_total','frota_circulante']].iloc[::6].to_string())
+agg = ba.groupby('ano_referencia')[['qtde_habitantes','frota_total','frota_circulante']].sum()
+print(agg)
+# how often does population change within a year?
+ch = ba.groupby(['codigo_ibge','ano_referencia']).qtde_habitantes.nunique()
+print("pop distinct values per munic-year:", ch.value_counts().to_dict())
+print("last month", loc.mes_ano_referencia.iloc[-1], sorted(loc[loc.ano_referencia==loc.ano_referencia.max()].mes_referencia.unique()))

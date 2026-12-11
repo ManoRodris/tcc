@@ -1,0 +1,176 @@
+UF: 3399 linhas, 103 meses; linhas com soma(tipos)≠TOTAL: 0
+MUN 2018-01: 5571 municípios, BA=417, sem código=1, total=97361097
+MUN 2018-02: 5571 municípios, BA=417, sem código=1, total=97591211
+MUN 2018-03: 5571 municípios, BA=417, sem código=1, total=97889879
+MUN 2018-04: 5571 municípios, BA=417, sem código=1, total=98201128
+MUN 2018-05: 5571 municípios, BA=417, sem código=1, total=98496154
+MUN 2018-06: 5571 municípios, BA=417, sem código=1, total=98783909
+MUN 2018-07: 5571 municípios, BA=417, sem código=1, total=99090731
+MUN 2018-08: 5571 municípios, BA=417, sem código=1, total=99443198
+MUN 2018-09: 5571 municípios, BA=417, sem código=1, total=99742877
+MUN 2018-10: 5571 municípios, BA=417, sem código=1, total=100094725
+MUN 2018-11: 5572 municípios, BA=417, sem código=2, total=100415050
+MUN 2018-12: 5572 municípios, BA=417, sem código=2, total=100746553
+MUN 2019-01: 5572 municípios, BA=417, sem código=2, total=101050113
+MUN 2019-02: 5572 municípios, BA=417, sem código=2, total=101346180
+MUN 2019-03: 5572 municípios, BA=417, sem código=2, total=101651770
+MUN 2019-04: 5572 municípios, BA=417, sem código=2, total=101991290
+MUN 2019-05: 5572 municípios, BA=417, sem código=2, total=102349866
+MUN 2019-06: 5572 municípios, BA=417, sem código=2, total=102666444
+MUN 2019-07: 5572 municípios, BA=417, sem código=2, total=103016009
+MUN 2019-08: 5572 municípios, BA=417, sem código=2, total=103363180
+MUN 2019-09: 5572 municípios, BA=417, sem código=2, total=103700263
+MUN 2019-10: 5572 municípios, BA=417, sem código=2, total=104067959
+MUN 2019-11: 5572 municípios, BA=417, sem código=2, total=104413498
+MUN 2019-12: 5572 municípios, BA=417, sem código=2, total=104784375
+MUN 2020-01: 5572 municípios, BA=417, sem código=2, total=105082903
+MUN 2020-02: 5572 municípios, BA=417, sem código=2, total=105376356
+MUN 2020-03: 5572 municípios, BA=417, sem código=2, total=105625858
+MUN 2020-04: 5572 municípios, BA=417, sem código=2, total=105715592
+MUN 2020-05: 5572 municípios, BA=417, sem código=2, total=105816018
+MUN 2020-06: 5572 municípios, BA=417, sem código=2, total=106010452
+MUN 2020-07: 5572 municípios, BA=417, sem código=2, total=106289700
+MUN 2020-08: 5572 municípios, BA=417, sem código=2, total=106589438
+MUN 2020-09: 5572 municípios, BA=417, sem código=2, total=106917780
+MUN 2020-10: 5572 municípios, BA=417, sem código=2, total=107250740
+MUN 2020-11: 5571 municípios, BA=417, sem código=1, total=107585150
+MUN 2020-12: 5571 municípios, BA=417, sem código=1, total=107948371
+MUN 2021-01: 5571 municípios, BA=417, sem código=1, total=108222494
+MUN 2021-02: 5571 municípios, BA=417, sem código=1, total=108464640
+MUN 2021-03: 5571 municípios, BA=417, sem código=1, total=108734638
+MUN 2021-04: 5571 municípios, BA=417, sem código=1, total=109022791
+MUN 2021-05: 5571 municípios, BA=417, sem código=1, total=109342158
+MUN 2021-06: 5571 municípios, BA=417, sem código=1, total=109651807
+MUN 2021-07: 5571 municípios, BA=417, sem código=1, total=109961381
+MUN 2021-08: 5571 municípios, BA=417, sem código=1, total=110255577
+MUN 2021-09: 5571 municípios, BA=417, sem código=1, total=110536718
+MUN 2021-10: 5571 municípios, BA=417, sem código=1, total=110812821
+MUN 2021-11: 5571 municípios, BA=417, sem código=1, total=111109134
+MUN 2021-12: 5571 municípios, BA=417, sem código=1, total=111446870
+MUN 2022-01: 5571 municípios, BA=417, sem código=1, total=111677746
+MUN 2022-02: 5571 municípios, BA=417, sem código=1, total=111899817
+MUN 2022-03: 5571 municípios, BA=417, sem código=1, total=112173572
+MUN 2022-04: 5571 municípios, BA=417, sem código=1, total=112444241
+MUN 2022-05: 5571 municípios, BA=417, sem código=1, total=112782839
+MUN 2022-06: 5571 municípios, BA=417, sem código=1, total=113098975
+MUN 2022-07: 5571 municípios, BA=417, sem código=1, total=113406884
+MUN 2022-08: 5571 municípios, BA=417, sem código=1, total=113753718
+MUN 2022-09: 5571 municípios, BA=417, sem código=1, total=114089246
+MUN 2022-10: 5571 municípios, BA=417, sem código=1, total=114406474
+MUN 2022-11: 5571 municípios, BA=417, sem código=1, total=114749444
+MUN 2022-12: 5571 municípios, BA=417, sem código=1, total=115116532
+MUN 2023-01: 5571 municípios, BA=417, sem código=1, total=115385143
+MUN 2023-02: 5571 municípios, BA=417, sem código=1, total=115630735
+MUN 2023-03: 5571 municípios, BA=417, sem código=1, total=115996093
+MUN 2023-04: 5571 municípios, BA=417, sem código=1, total=116293185
+MUN 2023-05: 5571 municípios, BA=417, sem código=1, total=116650727
+MUN 2023-06: 5571 municípios, BA=417, sem código=1, total=116999382
+MUN 2023-07: 5571 municípios, BA=417, sem código=1, total=117366780
+MUN 2023-08: 5571 municípios, BA=417, sem código=1, total=117738538
+MUN 2023-09: 5571 municípios, BA=417, sem código=1, total=118090209
+MUN 2023-10: 5571 municípios, BA=417, sem código=1, total=118465943
+MUN 2023-11: 5571 municípios, BA=417, sem código=1, total=118827435
+MUN 2023-12: 5571 municípios, BA=417, sem código=1, total=119227657
+MUN 2024-01: 5571 municípios, BA=417, sem código=1, total=119550340
+MUN 2024-02: 5571 municípios, BA=417, sem código=1, total=119869881
+MUN 2024-03: 5571 municípios, BA=417, sem código=1, total=120228826
+MUN 2024-04: 5571 municípios, BA=417, sem código=1, total=120639638
+MUN 2024-05: 5571 municípios, BA=417, sem código=1, total=121016361
+MUN 2024-06: 5571 municípios, BA=417, sem código=1, total=121416634
+MUN 2024-07: 5571 municípios, BA=417, sem código=1, total=121836610
+MUN 2024-08: 5573 municípios, BA=417, sem código=3, total=122259745
+MUN 2024-09: 5573 municípios, BA=417, sem código=3, total=122673059
+MUN 2024-10: 5572 municípios, BA=417, sem código=2, total=123126148
+MUN 2024-11: 5573 municípios, BA=417, sem código=3, total=123545924
+MUN 2024-12: 5573 municípios, BA=417, sem código=3, total=123974520
+MUN 2025-01: 5573 municípios, BA=417, sem código=3, total=124316271
+MUN 2025-02: 5573 municípios, BA=417, sem código=3, total=124676565
+MUN 2025-03: 5572 municípios, BA=417, sem código=2, total=125056172
+MUN 2025-04: 5572 municípios, BA=417, sem código=2, total=125467172
+MUN 2025-05: 5572 municípios, BA=417, sem código=2, total=125905961
+MUN 2025-06: 5571 municípios, BA=417, sem código=1, total=126316801
+MUN 2025-07: 5572 municípios, BA=417, sem código=1, total=126775108
+MUN 2025-08: 5572 municípios, BA=417, sem código=1, total=127206449
+MUN 2025-09: 5572 municípios, BA=417, sem código=1, total=127675763
+MUN 2025-10: 5572 municípios, BA=417, sem código=1, total=128170309
+MUN 2025-11: 5572 municípios, BA=417, sem código=1, total=128609318
+MUN 2025-12: 5572 municípios, BA=417, sem código=1, total=129102214
+MUN 2026-01: 5572 municípios, BA=417, sem código=1, total=129468562
+MUN 2026-02: 5572 municípios, BA=417, sem código=1, total=129844168
+MUN 2026-03: 5572 municípios, BA=417, sem código=1, total=130357731
+MUN 2026-04: 5572 municípios, BA=417, sem código=1, total=130837646
+MUN 2026-05: 5572 municípios, BA=417, sem código=1, total=131330213
+MUN 2026-06: 5572 municípios, BA=417, sem código=1, total=131818949
+MUN 2026-07: 5572 municípios, BA=417, sem código=1, total=132323836
+
+CORRESPONDÊNCIAS NÃO EXATAS (conferir): 
+  BA | LAGEDO DO TABOCAL -> 2919058 Lajedo do Tabocal [excecao_manual]
+  BA | SANTA TERESINHA -> 2928505 Santa Terezinha [excecao_manual]
+  GO | BOM JESUS -> 5203500 Bom Jesus de Goiás [excecao_manual]
+  MA | GOVERNADOR EDISON LOBAO -> 2104552 Ribeirãozinho do Maranhão [nome_renaest]
+  MG | AMPARO DA SERRA -> 3102506 Amparo do Serra [nome_renaest]
+  MG | BARAO D0 MONTE ALTO -> 3105509 Barão do Monte Alto [similaridade]
+  MG | BRASOPOLIS -> 3108909 Brazópolis [similaridade]
+  MG | GOUVEA -> 3127602 Gouveia [similaridade]
+  MG | MUNICIPIO NAO INFORMADO -> None  [sem_correspondencia]
+  MG | QUELUZITA -> 3153806 Queluzito [similaridade]
+  MT | POXOREO -> 5107008 Poxoréu [similaridade]
+  MT | SANTO ANTONIO DO LEVERGER -> 5107800 Santo Antônio de Leverger [nome_renaest]
+  MT | VILA BELA DA SANTISSIMA TRINDA -> 5105507 Vila Bela da Santíssima Trindade [prefixo_truncado]
+  PA | ELDORADO DOS CARAJAS -> 1502954 Eldorado do Carajás [similaridade]
+  PA | SANTA ISABEL DO PARA -> 1506500 Santa Izabel do Pará [similaridade]
+  PB | SANTAREM -> 2513653 Joca Claudino [excecao_manual]
+  PB | SAO DOMINGOS DE POMBAL -> 2513968 São Domingos [excecao_manual]
+  PE | BELEM DE SAO FRANCISCO -> 2601607 Belém do São Francisco [similaridade]
+  PE | IGUARACI -> 2606903 Iguaracy [similaridade]
+  PE | LAGOA DO ITAENGA -> 2608503 Lagoa de Itaenga [similaridade]
+  PI | SAO FRANCISCO DE ASSIS DO PIAU -> 2209658 São Francisco de Assis do Piauí [prefixo_truncado]
+  PR | BELA VISTA DO CAROBA -> 4102752 Bela Vista da Caroba [similaridade]
+  PR | MUNHOZ DE MELLO -> 4116307 Munhoz de Melo [similaridade]
+  PR | PINHAL DO SAO BENTO -> 4119251 Pinhal de São Bento [similaridade]
+  PR | SANTA CRUZ DO MONTE CASTELO -> 4123303 Santa Cruz de Monte Castelo [similaridade]
+  RJ | ARMACAO DE BUZIOS -> 3300233 Armação dos Búzios [similaridade]
+  RJ | MUNICIPIO NAO INFORMADO -> None  [sem_correspondencia]
+  RJ | PARATI -> 3303807 Paraty [excecao_manual]
+  RJ | TRAJANO DE MORAIS -> 3305901 Trajano de Moraes [similaridade]
+  RN | ARES -> 2401206 Arez [nome_renaest]
+  RN | BOA SAUDE -> 2405306 Januário Cicco [excecao_manual]
+  RN | LAGOA DANTA -> 2406205 Lagoa d'Anta [similaridade]
+  RO | NOVA DO MAMORE -> 1100338 Nova Mamoré [similaridade]
+  RR | SAO LUIZ -> 1400605 São Luiz do Anauá [nome_renaest]
+  RS | SANTANA DO LIVRAMENTO -> 4317103 Sant'Ana do Livramento [similaridade]
+  SC | BALNEARIO DE PICARRAS -> 4212809 Balneário Piçarras [similaridade]
+  SC | LAGEADO GRANDE -> 4209458 Lajeado Grande [similaridade]
+  SC | MUNICIPIO NAO INFORMADO -> None  [sem_correspondencia]
+  SC | PRESIDENTE CASTELO BRANCO -> 4213906 Presidente Castello Branco [similaridade]
+  SC | SAO LOURENCO D'OESTE -> 4216909 São Lourenço do Oeste [similaridade]
+  SC | SAO MIGUEL D'OESTE -> 4217204 São Miguel do Oeste [similaridade]
+  SE | AMPARO DE SAO FRANCISCO -> 2800100 Amparo do São Francisco [nome_renaest]
+  SP | EMBU -> 3515004 Embu das Artes [excecao_manual]
+  SP | IBITIUVA -> None  [sem_correspondencia]
+  SP | MUNICIPIO NAO INFORMADO -> None  [sem_correspondencia]
+  TO | COUTO DE MAGALHAES -> 1706001 Couto Magalhães [similaridade]
+  TO | FORTALEZA DO TABOCAO -> 1708254 Tabocão [nome_renaest]
+  TO | SAO VALERIO DA NATIVIDADE -> 1720499 São Valério [excecao_manual]
+
+MUNICÍPIOS SEM CÓDIGO IBGE (UF, nome Senatran: meses):
+  MG | MUNICIPIO NAO INFORMADO | 7 meses (2024-08 .. 2025-02)
+  RJ | MUNICIPIO NAO INFORMADO | 24 meses (2018-11 .. 2020-10)
+  SC | MUNICIPIO NAO INFORMADO | 2 meses (2024-08 .. 2024-09)
+  SP | IBITIUVA | 7 meses (2024-11 .. 2025-05)
+  SP | MUNICIPIO NAO INFORMADO | 103 meses (2018-01 .. 2026-07)
+[CORRIGIDO UF] 2024-02: arquivo de UF inconsistente com a soma dos municípios; substituído pela soma dos municípios (coluna fonte='soma_municipios').
+
+UF x soma dos municípios (após correção): |dif| máx = 0.0000% ; meses/UF com |dif|>0,01%: 0
+BA (amostra):
+            total  total_mun  dif_pct
+ano  mes                             
+2018 1    3978189    3978189      0.0
+2019 1    4155720    4155720      0.0
+2020 1    4348983    4348983      0.0
+2021 1    4521577    4521577      0.0
+2022 1    4707924    4707924      0.0
+2023 1    4902492    4902492      0.0
+2024 1    5138561    5138561      0.0
+2025 1    5412748    5412748      0.0
+2026 1    5737804    5737804      0.0
